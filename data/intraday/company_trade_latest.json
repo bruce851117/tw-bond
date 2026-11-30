@@ -1,95 +1,51 @@
 {
   "metadata": {
-    "updated_at": "2026-11-27T11:56:16+08:00",
-    "trade_date": "2026-11-27"
+    "updated_at": "2026-11-30T11:50:50+08:00",
+    "trade_date": "2026-11-30"
   },
   "rows": [
     {
-      "bond_code": "B618C4",
-      "bond_name": "P09台積6B",
+      "bond_code": "B618DG",
+      "bond_name": "P12台積2A",
       "issuer_name": "台積電",
-      "maturity_date": "2027-12-02",
-      "remaining_years": 1.0,
-      "last_rate": 1.55,
-      "high_rate": 1.55,
-      "low_rate": 1.55,
+      "maturity_date": "2028-05-03",
+      "remaining_years": 1.4,
+      "last_rate": 2.0,
+      "high_rate": 2.213,
+      "low_rate": 2.0,
       "raw": {
-        "債券代號": "B618C4",
-        "債券名稱": "P09台積6B",
+        "債券代號": "B618DG",
+        "債券名稱": "P12台積2A",
         "幣別": "TWD",
-        "發行日期": "2020/12/02",
-        "到期日期": "2027/12/02",
-        "票面利率": "0.44",
-        "最近殖利率/百元價": "1.55",
-        "最高殖利率/百元價": "1.55",
-        "最低殖利率/百元價": "1.55",
-        "發行資料": "https://mopsov.twse.com.tw/mops/web/t105sb10?firstin=true&TYPEK=otc&step=0&co_id=2330&bond_kind=4&bond_yrn=109-6&bond_subn=%E4%B9%99%E9%A1%9E&mature_date=&co_name=&filename="
-      }
-    },
-    {
-      "bond_code": "B618DK",
-      "bond_name": "P12台積3A",
-      "issuer_name": "台積電",
-      "maturity_date": "2028-06-01",
-      "remaining_years": 1.5,
-      "last_rate": 2.11,
-      "high_rate": 2.11,
-      "low_rate": 2.11,
-      "raw": {
-        "債券代號": "B618DK",
-        "債券名稱": "P12台積3A",
-        "幣別": "TWD",
-        "發行日期": "2023/06/01",
-        "到期日期": "2028/06/01",
+        "發行日期": "2023/05/03",
+        "到期日期": "2028/05/03",
         "票面利率": "1.6",
-        "最近殖利率/百元價": "2.11",
-        "最高殖利率/百元價": "2.11",
-        "最低殖利率/百元價": "2.11",
-        "發行資料": "https://mopsov.twse.com.tw/mops/web/t105sb10?firstin=true&TYPEK=otc&step=0&co_id=2330&bond_kind=4&bond_yrn=112-3&bond_subn=%E7%94%B2%E9%A1%9E&mature_date=&co_name=&filename="
+        "最近殖利率/百元價": "2",
+        "最高殖利率/百元價": "2.213",
+        "最低殖利率/百元價": "2",
+        "發行資料": "https://mopsov.twse.com.tw/mops/web/t105sb10?firstin=true&TYPEK=otc&step=0&co_id=2330&bond_kind=4&bond_yrn=112-2&bond_subn=%E7%94%B2%E9%A1%9E&mature_date=&co_name=&filename="
       }
     },
     {
-      "bond_code": "B618E6",
-      "bond_name": "P14台積5A",
-      "issuer_name": "台積電",
-      "maturity_date": "2030-11-20",
-      "remaining_years": 4.0,
-      "last_rate": 2.29,
-      "high_rate": 2.295,
-      "low_rate": 2.29,
+      "bond_code": "B903XY",
+      "bond_name": "P10台電3B",
+      "issuer_name": "台電",
+      "maturity_date": "2028-11-15",
+      "remaining_years": 2.0,
+      "last_rate": 1.4844,
+      "high_rate": 1.4844,
+      "low_rate": 1.4844,
       "raw": {
-        "債券代號": "B618E6",
-        "債券名稱": "P14台積5A",
+        "債券代號": "B903XY",
+        "債券名稱": "P10台電3B",
         "幣別": "TWD",
-        "發行日期": "2025/11/20",
-        "到期日期": "2030/11/20",
-        "票面利率": "1.5",
-        "最近殖利率/百元價": "2.29",
-        "最高殖利率/百元價": "2.295",
-        "最低殖利率/百元價": "2.29",
-        "發行資料": "https://mopsov.twse.com.tw/mops/web/t105sb10?firstin=true&TYPEK=otc&step=0&co_id=2330&bond_kind=4&bond_yrn=114-5&bond_subn=%E7%94%B2%E9%A1%9E&mature_date=&co_name=&filename="
-      }
-    },
-    {
-      "bond_code": "B99422",
-      "bond_name": "P15南山3",
-      "issuer_name": "南山人壽",
-      "maturity_date": "2036-10-27",
-      "remaining_years": 9.9,
-      "last_rate": 3.6275,
-      "high_rate": 3.6275,
-      "low_rate": 3.6275,
-      "raw": {
-        "債券代號": "B99422",
-        "債券名稱": "P15南山3",
-        "幣別": "TWD",
-        "發行日期": "2026/10/27",
-        "到期日期": "2036/10/27",
-        "票面利率": "3.75",
-        "最近殖利率/百元價": "3.6275",
-        "最高殖利率/百元價": "3.6275",
-        "最低殖利率/百元價": "3.6275",
-        "發行資料": "https://mopsov.twse.com.tw/mops/web/t105sb10?firstin=true&TYPEK=otc&step=0&co_id=5874&bond_kind=4&bond_yrn=115-3&bond_subn=%24M00000001&mature_date=&co_name=&filename="
+        "發行日期": "2021/11/15",
+        "到期日期": "2028/11/15",
+        "票面利率": "0.48",
+        "最近殖利率/百元價": "1.4844",
+        "最高殖利率/百元價": "1.4844",
+        "最低殖利率/百元價": "1.4844",
+        "發行資料": "https://mopsov.twse.com.tw/mops/web/t105sb10?firstin=true&TYPEK=otc&step=0&co_id=9963&bond_kind=4&bond_yrn=110-3&bond_subn=%E4%B9%99%E9%A1%9E&mature_date=&co_name=&filename="
       }
     },
     {
@@ -98,9 +54,9 @@
       "issuer_name": "富邦人壽",
       "maturity_date": "2036-10-22",
       "remaining_years": 9.9,
-      "last_rate": 3.6992,
+      "last_rate": 3.5774,
       "high_rate": 3.6992,
-      "low_rate": 3.3916,
+      "low_rate": 3.5774,
       "raw": {
         "債券代號": "B99519",
         "債券名稱": "P15富壽2A",
@@ -108,9 +64,9 @@
         "發行日期": "2026/10/22",
         "到期日期": "2036/10/22",
         "票面利率": "3.7",
-        "最近殖利率/百元價": "3.6992",
+        "最近殖利率/百元價": "3.5774",
         "最高殖利率/百元價": "3.6992",
-        "最低殖利率/百元價": "3.3916",
+        "最低殖利率/百元價": "3.5774",
         "發行資料": "https://mopsov.twse.com.tw/mops/web/t105sb10?firstin=true&TYPEK=otc&step=0&co_id=5865&bond_kind=4&bond_yrn=115-2&bond_subn=%E7%94%B2&mature_date=&co_name=&filename="
       }
     }
