@@ -2,7 +2,7 @@
   "metadata": {
     "dataset": "BDdys01a",
     "description": "等殖成交行情表（買賣斷）",
-    "last_updated": "2026-11-27T17:16:09+08:00"
+    "last_updated": "2026-11-30T17:16:11+08:00"
   },
   "dates": {
     "2026-01-02": {
@@ -39515,6 +39515,79 @@
           "Trading Value  (NTD$)": 49632858,
           "Total Trading Face Value (NTD$100 Mil.)": 0.5,
           "bond_code": "B618DK",
+          "market": "EBTS",
+          "market_zh": "等殖"
+        }
+      ]
+    },
+    "2026-11-30": {
+      "date": "2026-11-30",
+      "report": "BDdys01a",
+      "market": "EBTS",
+      "market_zh": "等殖",
+      "source_url": "https://www.tpex.org.tw/storage/bond_zone/tradeinfo/govbond/2026/202611/BDdys01a.20261130-C.xls",
+      "sha256": "4e5b689553c71bd72b469490b4aab865ba36441c8361330faaf0b7957d3f6bb9",
+      "sheet_name": "BDdys01a",
+      "header_row_1_based": 4,
+      "columns": [
+        "代號 Code",
+        "名稱 Name",
+        "Duration",
+        "DY",
+        "最低 Low",
+        "最高 High",
+        "平均 Average",
+        "漲跌 Change",
+        "11:55 - 12:00 平均 Averaged",
+        "最高 High_2",
+        "最低 Low_2",
+        "平均 Volume-Weighted Average",
+        "漲跌 Change_2",
+        "11:55 - 12:00 平均 Volume-Weighted Average",
+        "Trading Value  (NTD$)",
+        "Total Trading Face Value (NTD$100 Mil.)"
+      ],
+      "record_count": 2,
+      "records": [
+        {
+          "代號 Code": "A14102",
+          "名稱 Name": "114央債甲2",
+          "Duration": 0.14,
+          "DY": 0.14,
+          "最低 Low": 100.0019,
+          "最高 High": 100.0026,
+          "平均 Average": 100.0022,
+          "漲跌 Change": 0.001,
+          "11:55 - 12:00 平均 Averaged": "-",
+          "最高 High_2": 1.23,
+          "最低 Low_2": 1.225,
+          "平均 Volume-Weighted Average": 1.2275,
+          "漲跌 Change_2": -0.0075,
+          "11:55 - 12:00 平均 Volume-Weighted Average": 0,
+          "Trading Value  (NTD$)": 1000022040,
+          "Total Trading Face Value (NTD$100 Mil.)": 10,
+          "bond_code": "A14102",
+          "market": "EBTS",
+          "market_zh": "等殖"
+        },
+        {
+          "代號 Code": "A15108",
+          "名稱 Name": "115央債甲8",
+          "Duration": 4.51,
+          "DY": 4.76,
+          "最低 Low": 100.0651,
+          "最高 High": 100.0651,
+          "平均 Average": 100.0651,
+          "漲跌 Change": -0.1848,
+          "11:55 - 12:00 平均 Averaged": 100.0651,
+          "最高 High_2": 1.735,
+          "最低 Low_2": 1.735,
+          "平均 Volume-Weighted Average": 1.735,
+          "漲跌 Change_2": 0.0407,
+          "11:55 - 12:00 平均 Volume-Weighted Average": 1.735,
+          "Trading Value  (NTD$)": 100065144,
+          "Total Trading Face Value (NTD$100 Mil.)": 1,
+          "bond_code": "A15108",
           "market": "EBTS",
           "market_zh": "等殖"
         }
