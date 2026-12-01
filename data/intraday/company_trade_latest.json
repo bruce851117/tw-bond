@@ -1,29 +1,29 @@
 {
   "metadata": {
-    "updated_at": "2026-11-30T15:39:49+08:00",
-    "trade_date": "2026-11-30"
+    "updated_at": "2026-12-01T15:28:33+08:00",
+    "trade_date": "2026-12-01"
   },
   "rows": [
     {
-      "bond_code": "B618DG",
-      "bond_name": "P12台積2A",
+      "bond_code": "B618CW",
+      "bond_name": "P11台積1B",
       "issuer_name": "台積電",
-      "maturity_date": "2028-05-03",
-      "remaining_years": 1.4,
-      "last_rate": 2.0,
-      "high_rate": 2.213,
-      "low_rate": 2.0,
+      "maturity_date": "2029-01-12",
+      "remaining_years": 2.1,
+      "last_rate": 1.5106,
+      "high_rate": 1.5106,
+      "low_rate": 1.5106,
       "raw": {
-        "債券代號": "B618DG",
-        "債券名稱": "P12台積2A",
+        "債券代號": "B618CW",
+        "債券名稱": "P11台積1B",
         "幣別": "TWD",
-        "發行日期": "2023/05/03",
-        "到期日期": "2028/05/03",
-        "票面利率": "1.6",
-        "最近殖利率/百元價": "2",
-        "最高殖利率/百元價": "2.213",
-        "最低殖利率/百元價": "2",
-        "發行資料": "https://mopsov.twse.com.tw/mops/web/t105sb10?firstin=true&TYPEK=otc&step=0&co_id=2330&bond_kind=4&bond_yrn=112-2&bond_subn=%E7%94%B2%E9%A1%9E&mature_date=&co_name=&filename="
+        "發行日期": "2022/01/12",
+        "到期日期": "2029/01/12",
+        "票面利率": "0.72",
+        "最近殖利率/百元價": "1.5106",
+        "最高殖利率/百元價": "1.5106",
+        "最低殖利率/百元價": "1.5106",
+        "發行資料": "https://mopsov.twse.com.tw/mops/web/t105sb10?firstin=true&TYPEK=otc&step=0&co_id=2330&bond_kind=4&bond_yrn=111-1&bond_subn=%E4%B9%99%E9%A1%9E&mature_date=&co_name=&filename="
       }
     },
     {
@@ -32,9 +32,9 @@
       "issuer_name": "台電",
       "maturity_date": "2028-11-15",
       "remaining_years": 2.0,
-      "last_rate": 1.4844,
-      "high_rate": 1.4844,
-      "low_rate": 1.4844,
+      "last_rate": 1.4858,
+      "high_rate": 1.4858,
+      "low_rate": 1.4858,
       "raw": {
         "債券代號": "B903XY",
         "債券名稱": "P10台電3B",
@@ -42,32 +42,54 @@
         "發行日期": "2021/11/15",
         "到期日期": "2028/11/15",
         "票面利率": "0.48",
-        "最近殖利率/百元價": "1.4844",
-        "最高殖利率/百元價": "1.4844",
-        "最低殖利率/百元價": "1.4844",
+        "最近殖利率/百元價": "1.4858",
+        "最高殖利率/百元價": "1.4858",
+        "最低殖利率/百元價": "1.4858",
         "發行資料": "https://mopsov.twse.com.tw/mops/web/t105sb10?firstin=true&TYPEK=otc&step=0&co_id=9963&bond_kind=4&bond_yrn=110-3&bond_subn=%E4%B9%99%E9%A1%9E&mature_date=&co_name=&filename="
       }
     },
     {
-      "bond_code": "B99519",
-      "bond_name": "P15富壽2A",
-      "issuer_name": "富邦人壽",
-      "maturity_date": "2036-10-22",
-      "remaining_years": 9.9,
-      "last_rate": 3.5774,
-      "high_rate": 3.6992,
-      "low_rate": 3.5774,
+      "bond_code": "B94170",
+      "bond_name": "P09台灣大3",
+      "issuer_name": "台灣大",
+      "maturity_date": "2030-03-24",
+      "remaining_years": 3.3,
+      "last_rate": 2.25,
+      "high_rate": 2.25,
+      "low_rate": 2.25,
       "raw": {
-        "債券代號": "B99519",
-        "債券名稱": "P15富壽2A",
+        "債券代號": "B94170",
+        "債券名稱": "P09台灣大3",
         "幣別": "TWD",
-        "發行日期": "2026/10/22",
-        "到期日期": "2036/10/22",
-        "票面利率": "3.7",
-        "最近殖利率/百元價": "3.5774",
-        "最高殖利率/百元價": "3.6992",
-        "最低殖利率/百元價": "3.5774",
-        "發行資料": "https://mopsov.twse.com.tw/mops/web/t105sb10?firstin=true&TYPEK=otc&step=0&co_id=5865&bond_kind=4&bond_yrn=115-2&bond_subn=%E7%94%B2&mature_date=&co_name=&filename="
+        "發行日期": "2020/03/24",
+        "到期日期": "2030/03/24",
+        "票面利率": "0.72",
+        "最近殖利率/百元價": "2.25",
+        "最高殖利率/百元價": "2.25",
+        "最低殖利率/百元價": "2.25",
+        "發行資料": "https://mopsov.twse.com.tw/mops/web/t105sb10?firstin=true&TYPEK=otc&step=0&co_id=3045&bond_kind=4&bond_yrn=6&bond_subn=%E4%B8%99&mature_date=&co_name=&filename="
+      }
+    },
+    {
+      "bond_code": "B9AK07",
+      "bond_name": "P15凱基壽2A",
+      "issuer_name": "凱基人壽",
+      "maturity_date": "2036-06-10",
+      "remaining_years": 9.5,
+      "last_rate": 3.713,
+      "high_rate": 3.713,
+      "low_rate": 3.713,
+      "raw": {
+        "債券代號": "B9AK07",
+        "債券名稱": "P15凱基壽2A",
+        "幣別": "TWD",
+        "發行日期": "2026/06/10",
+        "到期日期": "2036/06/10",
+        "票面利率": "3.75",
+        "最近殖利率/百元價": "3.713",
+        "最高殖利率/百元價": "3.713",
+        "最低殖利率/百元價": "3.713",
+        "發行資料": "https://mopsov.twse.com.tw/mops/web/t105sb10?firstin=true&TYPEK=otc&step=0&co_id=2823&bond_kind=4&bond_yrn=115-2&bond_subn=%E7%94%B2&mature_date=&co_name=&filename="
       }
     }
   ]
