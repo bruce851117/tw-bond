@@ -2,7 +2,7 @@
   "metadata": {
     "dataset": "BDdys01a",
     "description": "等殖成交行情表（買賣斷）",
-    "last_updated": "2026-12-07T17:15:24+08:00"
+    "last_updated": "2026-12-08T17:15:38+08:00"
   },
   "dates": {
     "2026-01-02": {
@@ -40373,6 +40373,79 @@
           "Trading Value  (NTD$)": 198270754,
           "Total Trading Face Value (NTD$100 Mil.)": 2,
           "bond_code": "B94656",
+          "market": "EBTS",
+          "market_zh": "等殖"
+        }
+      ]
+    },
+    "2026-12-08": {
+      "date": "2026-12-08",
+      "report": "BDdys01a",
+      "market": "EBTS",
+      "market_zh": "等殖",
+      "source_url": "https://www.tpex.org.tw/storage/bond_zone/tradeinfo/govbond/2026/202612/BDdys01a.20261208-C.xls",
+      "sha256": "73ac15284d581143db035b6d82d88deb9d11a4f8149be14abb107d9660c76046",
+      "sheet_name": "BDdys01a",
+      "header_row_1_based": 4,
+      "columns": [
+        "代號 Code",
+        "名稱 Name",
+        "Duration",
+        "DY",
+        "最低 Low",
+        "最高 High",
+        "平均 Average",
+        "漲跌 Change",
+        "11:55 - 12:00 平均 Averaged",
+        "最高 High_2",
+        "最低 Low_2",
+        "平均 Volume-Weighted Average",
+        "漲跌 Change_2",
+        "11:55 - 12:00 平均 Volume-Weighted Average",
+        "Trading Value  (NTD$)",
+        "Total Trading Face Value (NTD$100 Mil.)"
+      ],
+      "record_count": 2,
+      "records": [
+        {
+          "代號 Code": "A06104",
+          "名稱 Name": "106央債甲4",
+          "Duration": 0.22,
+          "DY": 0.22,
+          "最低 Low": 99.9492,
+          "最高 High": 99.9492,
+          "平均 Average": 99.9492,
+          "漲跌 Change": -0.0128,
+          "11:55 - 12:00 平均 Averaged": "-",
+          "最高 High_2": 1.35,
+          "最低 Low_2": 1.35,
+          "平均 Volume-Weighted Average": 1.35,
+          "漲跌 Change_2": 0.06,
+          "11:55 - 12:00 平均 Volume-Weighted Average": 0,
+          "Trading Value  (NTD$)": 99949172,
+          "Total Trading Face Value (NTD$100 Mil.)": 1,
+          "bond_code": "A06104",
+          "market": "EBTS",
+          "market_zh": "等殖"
+        },
+        {
+          "代號 Code": "A09104",
+          "名稱 Name": "109央債甲4",
+          "Duration": 12.5,
+          "DY": 13.25,
+          "最低 Low": 83.3224,
+          "最高 High": 83.3224,
+          "平均 Average": 83.3224,
+          "漲跌 Change": -5.2002,
+          "11:55 - 12:00 平均 Averaged": "-",
+          "最高 High_2": 1.94,
+          "最低 Low_2": 1.94,
+          "平均 Volume-Weighted Average": 1.94,
+          "漲跌 Change_2": 0.4809,
+          "11:55 - 12:00 平均 Volume-Weighted Average": 0,
+          "Trading Value  (NTD$)": 416611900,
+          "Total Trading Face Value (NTD$100 Mil.)": 5,
+          "bond_code": "A09104",
           "market": "EBTS",
           "market_zh": "等殖"
         }
