@@ -2,7 +2,7 @@
   "metadata": {
     "dataset": "BDdys01a",
     "description": "等殖成交行情表（買賣斷）",
-    "last_updated": "2026-12-08T17:15:38+08:00"
+    "last_updated": "2026-12-09T17:15:47+08:00"
   },
   "dates": {
     "2026-01-02": {
@@ -40446,6 +40446,79 @@
           "Trading Value  (NTD$)": 416611900,
           "Total Trading Face Value (NTD$100 Mil.)": 5,
           "bond_code": "A09104",
+          "market": "EBTS",
+          "market_zh": "等殖"
+        }
+      ]
+    },
+    "2026-12-09": {
+      "date": "2026-12-09",
+      "report": "BDdys01a",
+      "market": "EBTS",
+      "market_zh": "等殖",
+      "source_url": "https://www.tpex.org.tw/storage/bond_zone/tradeinfo/govbond/2026/202612/BDdys01a.20261209-C.xls",
+      "sha256": "f640257f15f253afed6d9f031771df1d6b74b3bade33b8a9386b622e0f3a8a95",
+      "sheet_name": "BDdys01a",
+      "header_row_1_based": 4,
+      "columns": [
+        "代號 Code",
+        "名稱 Name",
+        "Duration",
+        "DY",
+        "最低 Low",
+        "最高 High",
+        "平均 Average",
+        "漲跌 Change",
+        "11:55 - 12:00 平均 Averaged",
+        "最高 High_2",
+        "最低 Low_2",
+        "平均 Volume-Weighted Average",
+        "漲跌 Change_2",
+        "11:55 - 12:00 平均 Volume-Weighted Average",
+        "Trading Value  (NTD$)",
+        "Total Trading Face Value (NTD$100 Mil.)"
+      ],
+      "record_count": 2,
+      "records": [
+        {
+          "代號 Code": "B618BS",
+          "名稱 Name": "P09台積2C",
+          "Duration": 3.23,
+          "DY": 3.34,
+          "最低 Low": 94.3437,
+          "最高 High": 94.3529,
+          "平均 Average": 94.3483,
+          "漲跌 Change": -1.5065,
+          "11:55 - 12:00 平均 Averaged": "-",
+          "最高 High_2": 2.38,
+          "最低 Low_2": 2.377,
+          "平均 Volume-Weighted Average": 2.3785,
+          "漲跌 Change_2": 0.4885,
+          "11:55 - 12:00 平均 Volume-Weighted Average": 0,
+          "Trading Value  (NTD$)": 377393200,
+          "Total Trading Face Value (NTD$100 Mil.)": 4,
+          "bond_code": "B618BS",
+          "market": "EBTS",
+          "market_zh": "等殖"
+        },
+        {
+          "代號 Code": "B618CU",
+          "名稱 Name": "P10台積6C",
+          "Duration": 1.95,
+          "DY": 2,
+          "最低 Low": 97.2295,
+          "最高 High": 97.237,
+          "平均 Average": 97.2342,
+          "漲跌 Change": -0.2638,
+          "11:55 - 12:00 平均 Averaged": "-",
+          "最高 High_2": 2.154,
+          "最低 Low_2": 2.15,
+          "平均 Volume-Weighted Average": 2.1515,
+          "漲跌 Change_2": 0.1409,
+          "11:55 - 12:00 平均 Volume-Weighted Average": 0,
+          "Trading Value  (NTD$)": 291702632,
+          "Total Trading Face Value (NTD$100 Mil.)": 3,
+          "bond_code": "B618CU",
           "market": "EBTS",
           "market_zh": "等殖"
         }
