@@ -1,7 +1,74 @@
 {
   "metadata": {
-    "updated_at": "2026-12-28T09:12:50+08:00",
-    "trade_date": "2026-12-28"
+    "updated_at": "2026-12-30T14:05:47+08:00",
+    "trade_date": "2026-12-30"
   },
-  "rows": []
+  "rows": [
+    {
+      "bond_code": "B97890",
+      "bond_name": "P15富邦金2A",
+      "issuer_name": "富邦金",
+      "maturity_date": "2028-12-30",
+      "remaining_years": 2.0,
+      "last_rate": 2.4,
+      "high_rate": 2.4,
+      "low_rate": 2.4,
+      "raw": {
+        "債券代號": "B97890",
+        "債券名稱": "P15富邦金2A",
+        "幣別": "TWD",
+        "發行日期": "2026/12/30",
+        "到期日期": "2028/12/30",
+        "票面利率": "2.4",
+        "最近殖利率/百元價": "2.4",
+        "最高殖利率/百元價": "2.4",
+        "最低殖利率/百元價": "2.4",
+        "發行資料": "https://mopsov.twse.com.tw/mops/web/t105sb10?firstin=true&TYPEK=otc&step=0&co_id=2881&bond_kind=4&bond_yrn=115-2&bond_subn=%E7%94%B2&mature_date=&co_name=&filename="
+      }
+    },
+    {
+      "bond_code": "B97891",
+      "bond_name": "P15富邦金2B",
+      "issuer_name": "富邦金",
+      "maturity_date": "2031-12-30",
+      "remaining_years": 5.0,
+      "last_rate": 2.6,
+      "high_rate": 2.6,
+      "low_rate": 2.6,
+      "raw": {
+        "債券代號": "B97891",
+        "債券名稱": "P15富邦金2B",
+        "幣別": "TWD",
+        "發行日期": "2026/12/30",
+        "到期日期": "2031/12/30",
+        "票面利率": "2.6",
+        "最近殖利率/百元價": "2.6",
+        "最高殖利率/百元價": "2.6",
+        "最低殖利率/百元價": "2.6",
+        "發行資料": "https://mopsov.twse.com.tw/mops/web/t105sb10?firstin=true&TYPEK=otc&step=0&co_id=2881&bond_kind=4&bond_yrn=115-2&bond_subn=%E4%B9%99&mature_date=&co_name=&filename="
+      }
+    },
+    {
+      "bond_code": "B97892",
+      "bond_name": "P15富邦金2C",
+      "issuer_name": "富邦金",
+      "maturity_date": "2036-12-30",
+      "remaining_years": 10.0,
+      "last_rate": 2.75,
+      "high_rate": 2.75,
+      "low_rate": 2.75,
+      "raw": {
+        "債券代號": "B97892",
+        "債券名稱": "P15富邦金2C",
+        "幣別": "TWD",
+        "發行日期": "2026/12/30",
+        "到期日期": "2036/12/30",
+        "票面利率": "2.75",
+        "最近殖利率/百元價": "2.75",
+        "最高殖利率/百元價": "2.75",
+        "最低殖利率/百元價": "2.75",
+        "發行資料": "https://mopsov.twse.com.tw/mops/web/t105sb10?firstin=true&TYPEK=otc&step=0&co_id=2881&bond_kind=4&bond_yrn=115-2&bond_subn=%E4%B8%99&mature_date=&co_name=&filename="
+      }
+    }
+  ]
 }
